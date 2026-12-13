@@ -1,0 +1,18 @@
+[build-system]
+requires = ["setuptools>=68"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "django-gamedevdb"
+version = "0.1.0"
+description = "Django helpers, template tags, and VRAM/sprite-sheet calculators for indie game studio sites (GameDevDB)"
+readme = "README.md"
+license = {text = "MIT"}
+authors = [{name = "GameDevDB", email = "oss@gamedevdb.com"}]
+requires-python = ">=3.10"
+dependencies = ["Django>=4.2"]
+
+[project.urls]
+Homepage = "https://gamedevdb.com"
+Documentation = "https://gamedevdb.com/free-tools/vram-texture-budget-calculator"
+Repository = "https://github.com/nyyhao/django-gamedevdb"
